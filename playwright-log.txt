@@ -1,0 +1,273 @@
+{"level":30,"time":"2025-09-25T11:54:54.760Z","pid":11324,"hostname":"ASY-9180652549","msg":"Listening on 127.0.0.1:53035"}
+(node:11324) DeprecationWarning: Calling start() is no longer necessary. It can be safely omitted.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":30,"time":"2025-09-25T11:54:55.014Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-09-25T11:54:56.250Z","pid":11324,"hostname":"ASY-9180652549","msg":"Adding browser to stack: chromium, version: 140.0.7339.186"}
+{"level":30,"time":"2025-09-25T11:54:56.251Z","pid":11324,"hostname":"ASY-9180652549","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-09-25T11:54:56.251Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-09-25T11:54:56.264Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-09-25T11:54:56.264Z","pid":11324,"hostname":"ASY-9180652549","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@1d6488b4b56e3f509304db5e8f7a3fa3\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=b6441a29-0934-4c26-87df-9c565a6a832b\"}"}
+{"level":30,"time":"2025-09-25T11:54:56.300Z","pid":11324,"hostname":"ASY-9180652549","msg":"Setting default timeout for context context=922c7f57-ff44-4703-bddb-92ad62168dc0 to 10000"}
+{"level":30,"time":"2025-09-25T11:54:56.300Z","pid":11324,"hostname":"ASY-9180652549","msg":"Changed active context: context=922c7f57-ff44-4703-bddb-92ad62168dc0"}
+{"level":30,"time":"2025-09-25T11:54:57.114Z","pid":11324,"hostname":"ASY-9180652549","msg":"Video path: undefined"}
+{"level":30,"time":"2025-09-25T11:54:57.114Z","pid":11324,"hostname":"ASY-9180652549","msg":"Changed active page"}
+{"level":30,"time":"2025-09-25T11:54:59.090Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method newPage"}
+{"level":30,"time":"2025-09-25T11:54:59.102Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:54:59.103Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with h2 in page."}
+{"level":30,"time":"2025-09-25T11:54:59.158Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:54:59.164Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-09-25T11:54:59.164Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=username in page."}
+{"level":30,"time":"2025-09-25T11:54:59.180Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method fillText"}
+{"level":30,"time":"2025-09-25T11:54:59.184Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-09-25T11:54:59.184Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=password in page."}
+{"level":30,"time":"2025-09-25T11:54:59.204Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method fillText"}
+{"level":30,"time":"2025-09-25T11:54:59.213Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method scrollToElement"}
+{"level":30,"time":"2025-09-25T11:54:59.213Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=submit in page."}
+{"level":30,"time":"2025-09-25T11:54:59.294Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method scrollToElement"}
+{"level":30,"time":"2025-09-25T11:54:59.298Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method click"}
+{"level":30,"time":"2025-09-25T11:54:59.298Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=submit in page."}
+{"level":30,"time":"2025-09-25T11:55:00.259Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method click"}
+{"level":30,"time":"2025-09-25T11:55:00.265Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:00.265Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with text=Logged In Successfully in page."}
+{"level":30,"time":"2025-09-25T11:55:00.352Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:00.377Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-09-25T11:55:00.401Z","pid":11324,"hostname":"ASY-9180652549","msg":"Removed page=fe3d9258-a864-4bd0-8564-0a42c7a5ceb4 from context=922c7f57-ff44-4703-bddb-92ad62168dc0 page stack"}
+{"level":30,"time":"2025-09-25T11:55:01.104Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:12419:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13368:59)
+    at PlaywrightServer.setTimeout (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13617:57)
+    at Object.onReceiveHalfClose (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-09-25T11:55:01.113Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:01.114Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:01.119Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:01.119Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:01.128Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-09-25T11:55:01.794Z","pid":11324,"hostname":"ASY-9180652549","msg":"Adding browser to stack: chromium, version: 140.0.7339.186"}
+{"level":30,"time":"2025-09-25T11:55:01.794Z","pid":11324,"hostname":"ASY-9180652549","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-09-25T11:55:01.794Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-09-25T11:55:01.799Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-09-25T11:55:01.799Z","pid":11324,"hostname":"ASY-9180652549","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@dab9bde1407bb47d1136339a3ada5a6d\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=b590f602-4d42-483c-96c7-7dae0e29a062\"}"}
+{"level":30,"time":"2025-09-25T11:55:01.810Z","pid":11324,"hostname":"ASY-9180652549","msg":"Setting default timeout for context context=b3228342-bcfd-47ec-a6b0-6d73a5fdbab0 to 10000"}
+{"level":30,"time":"2025-09-25T11:55:01.810Z","pid":11324,"hostname":"ASY-9180652549","msg":"Changed active context: context=b3228342-bcfd-47ec-a6b0-6d73a5fdbab0"}
+{"level":30,"time":"2025-09-25T11:55:02.378Z","pid":11324,"hostname":"ASY-9180652549","msg":"Video path: undefined"}
+{"level":30,"time":"2025-09-25T11:55:02.379Z","pid":11324,"hostname":"ASY-9180652549","msg":"Changed active page"}
+{"level":30,"time":"2025-09-25T11:55:04.243Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method newPage"}
+{"level":30,"time":"2025-09-25T11:55:04.257Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:04.257Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with h2 in page."}
+{"level":30,"time":"2025-09-25T11:55:04.313Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:04.318Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:04.319Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=username in page."}
+{"level":30,"time":"2025-09-25T11:55:04.332Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:04.336Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:04.336Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=password in page."}
+{"level":30,"time":"2025-09-25T11:55:04.355Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:04.365Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method scrollToElement"}
+{"level":30,"time":"2025-09-25T11:55:04.365Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=submit in page."}
+{"level":30,"time":"2025-09-25T11:55:04.445Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method scrollToElement"}
+{"level":30,"time":"2025-09-25T11:55:04.448Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method click"}
+{"level":30,"time":"2025-09-25T11:55:04.448Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=submit in page."}
+{"level":30,"time":"2025-09-25T11:55:04.487Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method click"}
+{"level":30,"time":"2025-09-25T11:55:04.494Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:04.494Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=error in page."}
+{"level":30,"time":"2025-09-25T11:55:04.498Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:04.501Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getText"}
+{"level":30,"time":"2025-09-25T11:55:04.501Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=error in page."}
+{"level":30,"time":"2025-09-25T11:55:04.534Z","pid":11324,"hostname":"ASY-9180652549","msg":"Retrieved text for element id=error containing Your username is invalid!"}
+{"level":30,"time":"2025-09-25T11:55:04.534Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getText"}
+{"level":30,"time":"2025-09-25T11:55:04.541Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-09-25T11:55:04.559Z","pid":11324,"hostname":"ASY-9180652549","msg":"Removed page=fe3ba820-94bb-46dd-86f4-38032b3d1472 from context=b3228342-bcfd-47ec-a6b0-6d73a5fdbab0 page stack"}
+{"level":30,"time":"2025-09-25T11:55:05.101Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:12419:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13368:59)
+    at PlaywrightServer.setTimeout (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13617:57)
+    at Object.onReceiveHalfClose (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-09-25T11:55:05.110Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:05.110Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:05.115Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:05.115Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:05.120Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-09-25T11:55:05.715Z","pid":11324,"hostname":"ASY-9180652549","msg":"Adding browser to stack: chromium, version: 140.0.7339.186"}
+{"level":30,"time":"2025-09-25T11:55:05.715Z","pid":11324,"hostname":"ASY-9180652549","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-09-25T11:55:05.716Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-09-25T11:55:05.720Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-09-25T11:55:05.720Z","pid":11324,"hostname":"ASY-9180652549","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@c277c4452c1a989e1fbc6f4b082af52f\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=16d1e31a-0f22-474b-bfae-017d07f1b95a\"}"}
+{"level":30,"time":"2025-09-25T11:55:05.733Z","pid":11324,"hostname":"ASY-9180652549","msg":"Setting default timeout for context context=133c8a5b-b459-473d-9113-3dce498324b5 to 10000"}
+{"level":30,"time":"2025-09-25T11:55:05.734Z","pid":11324,"hostname":"ASY-9180652549","msg":"Changed active context: context=133c8a5b-b459-473d-9113-3dce498324b5"}
+{"level":30,"time":"2025-09-25T11:55:06.306Z","pid":11324,"hostname":"ASY-9180652549","msg":"Video path: undefined"}
+{"level":30,"time":"2025-09-25T11:55:06.306Z","pid":11324,"hostname":"ASY-9180652549","msg":"Changed active page"}
+{"level":30,"time":"2025-09-25T11:55:08.008Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method newPage"}
+{"level":30,"time":"2025-09-25T11:55:08.018Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:08.018Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with h2 in page."}
+{"level":30,"time":"2025-09-25T11:55:08.065Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:08.071Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:08.071Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=username in page."}
+{"level":30,"time":"2025-09-25T11:55:08.094Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:08.100Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:08.100Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=password in page."}
+{"level":30,"time":"2025-09-25T11:55:08.117Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:08.122Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=submit in page."}
+{"level":30,"time":"2025-09-25T11:55:08.122Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method scrollToElement"}
+{"level":30,"time":"2025-09-25T11:55:08.177Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method scrollToElement"}
+{"level":30,"time":"2025-09-25T11:55:08.181Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method click"}
+{"level":30,"time":"2025-09-25T11:55:08.181Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=submit in page."}
+{"level":30,"time":"2025-09-25T11:55:08.252Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method click"}
+{"level":30,"time":"2025-09-25T11:55:08.260Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:08.260Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=error in page."}
+{"level":30,"time":"2025-09-25T11:55:08.267Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:08.271Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getText"}
+{"level":30,"time":"2025-09-25T11:55:08.271Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=error in page."}
+{"level":30,"time":"2025-09-25T11:55:08.298Z","pid":11324,"hostname":"ASY-9180652549","msg":"Retrieved text for element id=error containing Your password is invalid!"}
+{"level":30,"time":"2025-09-25T11:55:08.298Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getText"}
+{"level":30,"time":"2025-09-25T11:55:08.301Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-09-25T11:55:08.330Z","pid":11324,"hostname":"ASY-9180652549","msg":"Removed page=14308b8d-84c1-49b7-bc1e-2e5e9b82b26c from context=133c8a5b-b459-473d-9113-3dce498324b5 page stack"}
+{"level":30,"time":"2025-09-25T11:55:08.866Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:12419:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13368:59)
+    at PlaywrightServer.setTimeout (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13617:57)
+    at Object.onReceiveHalfClose (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-09-25T11:55:08.880Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:08.880Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:08.884Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:08.884Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:08.888Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-09-25T11:55:09.511Z","pid":11324,"hostname":"ASY-9180652549","msg":"Adding browser to stack: chromium, version: 140.0.7339.186"}
+{"level":30,"time":"2025-09-25T11:55:09.511Z","pid":11324,"hostname":"ASY-9180652549","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-09-25T11:55:09.511Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-09-25T11:55:09.516Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-09-25T11:55:09.516Z","pid":11324,"hostname":"ASY-9180652549","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@28aee7d382220adb6fb3baa8e13b19ea\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=c4d1ee7d-a5ca-487b-b58c-a020a93ab08f\"}"}
+{"level":30,"time":"2025-09-25T11:55:09.547Z","pid":11324,"hostname":"ASY-9180652549","msg":"Setting default timeout for context context=2bfbcbb7-765f-41f4-9ef6-940249a62ff0 to 10000"}
+{"level":30,"time":"2025-09-25T11:55:09.547Z","pid":11324,"hostname":"ASY-9180652549","msg":"Changed active context: context=2bfbcbb7-765f-41f4-9ef6-940249a62ff0"}
+{"level":30,"time":"2025-09-25T11:55:10.083Z","pid":11324,"hostname":"ASY-9180652549","msg":"Video path: undefined"}
+{"level":30,"time":"2025-09-25T11:55:10.083Z","pid":11324,"hostname":"ASY-9180652549","msg":"Changed active page"}
+{"level":30,"time":"2025-09-25T11:55:11.719Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method newPage"}
+{"level":30,"time":"2025-09-25T11:55:11.726Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:11.726Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with h2 in page."}
+{"level":30,"time":"2025-09-25T11:55:11.755Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:11.762Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:11.762Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=password in page."}
+{"level":30,"time":"2025-09-25T11:55:11.778Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:11.783Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method scrollToElement"}
+{"level":30,"time":"2025-09-25T11:55:11.783Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=submit in page."}
+{"level":30,"time":"2025-09-25T11:55:11.859Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method scrollToElement"}
+{"level":30,"time":"2025-09-25T11:55:11.863Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method click"}
+{"level":30,"time":"2025-09-25T11:55:11.863Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=submit in page."}
+{"level":30,"time":"2025-09-25T11:55:11.909Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method click"}
+{"level":30,"time":"2025-09-25T11:55:11.913Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:11.913Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=error in page."}
+{"level":30,"time":"2025-09-25T11:55:11.916Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:11.919Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getText"}
+{"level":30,"time":"2025-09-25T11:55:11.919Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=error in page."}
+{"level":30,"time":"2025-09-25T11:55:11.944Z","pid":11324,"hostname":"ASY-9180652549","msg":"Retrieved text for element id=error containing Your username is invalid!"}
+{"level":30,"time":"2025-09-25T11:55:11.944Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getText"}
+{"level":30,"time":"2025-09-25T11:55:11.949Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-09-25T11:55:11.975Z","pid":11324,"hostname":"ASY-9180652549","msg":"Removed page=874ffc2d-603c-4465-8706-fe923e3bda88 from context=2bfbcbb7-765f-41f4-9ef6-940249a62ff0 page stack"}
+{"level":30,"time":"2025-09-25T11:55:12.545Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:12419:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13368:59)
+    at PlaywrightServer.setTimeout (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13617:57)
+    at Object.onReceiveHalfClose (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-09-25T11:55:12.551Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:12.551Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:12.559Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:12.559Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:12.564Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method newBrowser"}
+{"level":30,"time":"2025-09-25T11:55:13.353Z","pid":11324,"hostname":"ASY-9180652549","msg":"Adding browser to stack: chromium, version: 140.0.7339.186"}
+{"level":30,"time":"2025-09-25T11:55:13.353Z","pid":11324,"hostname":"ASY-9180652549","msg":"Adding 0 contexts to browser"}
+{"level":30,"time":"2025-09-25T11:55:13.353Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method newBrowser"}
+{"level":30,"time":"2025-09-25T11:55:13.359Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method newPage"}
+{"level":30,"time":"2025-09-25T11:55:13.360Z","pid":11324,"hostname":"ASY-9180652549","msg":"currentBrowser: {\"name\":\"chromium\",\"browser\":{\"_type\":\"Browser\",\"_guid\":\"browser@291cec1a8d5d38f51d0714dc47f924a1\"},\"headless\":false,\"_contextStack\":[],\"id\":\"browser=e749d52c-287c-4787-971b-9a1f18590a5b\"}"}
+{"level":30,"time":"2025-09-25T11:55:13.399Z","pid":11324,"hostname":"ASY-9180652549","msg":"Setting default timeout for context context=7b9162ab-4f01-485c-bf95-99303f12e9c5 to 10000"}
+{"level":30,"time":"2025-09-25T11:55:13.399Z","pid":11324,"hostname":"ASY-9180652549","msg":"Changed active context: context=7b9162ab-4f01-485c-bf95-99303f12e9c5"}
+{"level":30,"time":"2025-09-25T11:55:14.166Z","pid":11324,"hostname":"ASY-9180652549","msg":"Video path: undefined"}
+{"level":30,"time":"2025-09-25T11:55:14.166Z","pid":11324,"hostname":"ASY-9180652549","msg":"Changed active page"}
+{"level":30,"time":"2025-09-25T11:55:15.715Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method newPage"}
+{"level":30,"time":"2025-09-25T11:55:15.718Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:15.718Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with h2 in page."}
+{"level":30,"time":"2025-09-25T11:55:15.747Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:15.751Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:15.751Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=username in page."}
+{"level":30,"time":"2025-09-25T11:55:15.769Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method fillText"}
+{"level":30,"time":"2025-09-25T11:55:15.778Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method scrollToElement"}
+{"level":30,"time":"2025-09-25T11:55:15.778Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=submit in page."}
+{"level":30,"time":"2025-09-25T11:55:15.856Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method scrollToElement"}
+{"level":30,"time":"2025-09-25T11:55:15.861Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method click"}
+{"level":30,"time":"2025-09-25T11:55:15.861Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=submit in page."}
+{"level":30,"time":"2025-09-25T11:55:15.910Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method click"}
+{"level":30,"time":"2025-09-25T11:55:15.914Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:15.914Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=error in page."}
+{"level":30,"time":"2025-09-25T11:55:15.917Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method waitForElementState"}
+{"level":30,"time":"2025-09-25T11:55:15.921Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getText"}
+{"level":30,"time":"2025-09-25T11:55:15.922Z","pid":11324,"hostname":"ASY-9180652549","msg":"Strict mode is enabled, find Locator with id=error in page."}
+{"level":30,"time":"2025-09-25T11:55:15.943Z","pid":11324,"hostname":"ASY-9180652549","msg":"Retrieved text for element id=error containing Your password is invalid!"}
+{"level":30,"time":"2025-09-25T11:55:15.943Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getText"}
+{"level":30,"time":"2025-09-25T11:55:15.949Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method closeBrowser"}
+{"level":30,"time":"2025-09-25T11:55:15.968Z","pid":11324,"hostname":"ASY-9180652549","msg":"Removed page=99c792ca-d96d-426d-bd98-dc5b40e7c99c from context=7b9162ab-4f01-485c-bf95-99303f12e9c5 page stack"}
+{"level":30,"time":"2025-09-25T11:55:16.579Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method closeBrowser"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:12419:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13368:59)
+    at PlaywrightServer.setTimeout (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13617:57)
+    at Object.onReceiveHalfClose (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-09-25T11:55:16.587Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:16.587Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getBrowserCatalog"}
+================= Original suppressed error =================
+Error: Browser has been closed.
+    at PlaywrightState.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:12419:15)
+    at PlaywrightServer.getActiveBrowser (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13368:59)
+    at PlaywrightServer.setTimeout (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\index.js:13617:57)
+    at Object.onReceiveHalfClose (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server.js:1464:25)
+    at BaseServerInterceptingCall.maybePushNextMessage (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:595:31)
+    at BaseServerInterceptingCall.handleEndEvent (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:635:14)
+    at ServerHttp2Stream.<anonymous> (C:\Users\NIED025\Documents\Bootcamp Testsmarter AI\Training\venv\Lib\site-packages\Browser\wrapper\node_modules\@grpc\grpc-js\build\src\server-interceptors.js:394:18)
+    at ServerHttp2Stream.emit (node:events:531:35)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+=============================================================
+{"level":30,"time":"2025-09-25T11:55:16.598Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:16.598Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method getBrowserCatalog"}
+{"level":30,"time":"2025-09-25T11:55:17.872Z","pid":11324,"hostname":"ASY-9180652549","msg":"Start of node method closeAllBrowsers"}
+{"level":30,"time":"2025-09-25T11:55:17.873Z","pid":11324,"hostname":"ASY-9180652549","msg":"End of node method closeAllBrowsers"}

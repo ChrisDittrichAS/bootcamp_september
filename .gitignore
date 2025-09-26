@@ -1,0 +1,15 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Robot Framework output files
+log.html
+output.xml
+report.html
+selenium-screenshot-*.png
+
+# IDE specific files
+.vscode/
+.idea/
+*.swp
