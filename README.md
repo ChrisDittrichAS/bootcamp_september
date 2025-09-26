@@ -157,3 +157,4 @@ Results are generated after each test run:
 
 ---
 For more information, refer to the documentation in the `docs` folder.
+
